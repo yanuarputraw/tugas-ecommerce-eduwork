@@ -34,7 +34,7 @@
                         </form>
                     @else
                         <a href="{{ route('login') }}" class="text-sm text-gray-700 hover:text-green-600 px-3">Login</a>
-                        <a href="{{ route('register') }} class="text-sm text-gray-700 hover:text-green-600 px-3">Register</a>
+                        <a href="{{ route('register') }}" class="text-sm text-gray-700 hover:text-green-600 px-3">Register</a>
                     @endauth
                 </div>
             </div>
